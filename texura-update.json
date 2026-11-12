@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "platforms": {
+    "osx-arm64": {
+      "version": "0.1.0+20261111.113800",
+      "file": "Texura-osx-arm64.dmg",
+      "sha256": "fe8158697d1d3d9f19530b9826497d422a9ba05c725448076339f07f260ea734",
+      "size": 16681987,
+      "publishedAt": "2026-11-12T02:24:23.624Z",
+      "notes": ""
+    },
+    "osx-x64": {
+      "version": "0.1.0+20261111.113800",
+      "file": "Texura-osx-x64.dmg",
+      "sha256": "c180b8b3b8cb8d3fdb9f77a83bddd7dedd615743f49d20fce79230bac82d789c",
+      "size": 18018047,
+      "publishedAt": "2026-11-12T02:24:23.586Z",
+      "notes": ""
+    },
+    "linux-x64": {
+      "version": "0.1.0+20261111.113800",
+      "file": "Texura-linux-x64.tar.gz",
+      "sha256": "81219dfa25c84b7f23bbb0422e8d8fb768a63e964a373a5c0825988e24fabf94",
+      "size": 170458699,
+      "publishedAt": "2026-11-12T02:24:22.711Z",
+      "notes": ""
+    },
+    "win-x64": {
+      "version": "0.1.0+20261111.113800",
+      "file": "Texura-win-x64.exe",
+      "sha256": "58cb8a8d858e3ae762d4469da211aab9c593e11bece95ef2b58b26fb24a342c9",
+      "size": 20199936,
+      "publishedAt": "2026-11-12T02:24:22.504Z",
+      "notes": ""
+    },
+    "linux-arm64": {
+      "version": "0.1.0+20261111.113800",
+      "file": "Texura-linux-arm64.tar.gz",
+      "sha256": "996478346d7ebb809e264e85300d537aa4f0c2140a13343ec6e4f52624f2bebf",
+      "size": 172464756,
+      "publishedAt": "2026-11-12T02:24:23.176Z",
+      "notes": ""
+    }
+  }
+}
