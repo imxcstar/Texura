@@ -2,48 +2,48 @@
   "schemaVersion": 1,
   "platforms": {
     "osx-arm64": {
-      "version": "0.1.0+20261226.013437",
+      "version": "0.1.0+20261226.173810",
       "file": "Texura-osx-arm64.dmg",
-      "path": "updates/packages/0.1.0+20261226.013437/osx-arm64/Texura-osx-arm64.dmg",
-      "sha256": "74062172f3fdc4266a35d92613eae54c9a33f9c512d6bdb0aff93989560726fd",
-      "size": 20862323,
-      "publishedAt": "2026-12-26T03:43:38.663Z",
+      "path": "updates/packages/0.1.0+20261226.173810/osx-arm64/Texura-osx-arm64.dmg",
+      "sha256": "4ef8c266c30493aa298b03f4ef42ff226ea6197914c98038b4ce47d4fd9a411a",
+      "size": 21261211,
+      "publishedAt": "2026-12-26T17:50:22.052Z",
       "notes": ""
     },
     "osx-x64": {
-      "version": "0.1.0+20261226.013437",
+      "version": "0.1.0+20261226.173810",
       "file": "Texura-osx-x64.dmg",
-      "path": "updates/packages/0.1.0+20261226.013437/osx-x64/Texura-osx-x64.dmg",
-      "sha256": "c00ca73cc4da7d84e4e43a323c9263eab6bef66ed5ef83e2a20c7677a192334d",
-      "size": 22577457,
-      "publishedAt": "2026-12-26T03:47:09.058Z",
+      "path": "updates/packages/0.1.0+20261226.173810/osx-x64/Texura-osx-x64.dmg",
+      "sha256": "e42d536d42d77904a1972a8c70468dc1603c22b2935629ff11ba47c23361c237",
+      "size": 22986693,
+      "publishedAt": "2026-12-26T17:50:23.348Z",
       "notes": ""
     },
     "linux-x64": {
-      "version": "0.1.0+20261226.013437",
+      "version": "0.1.0+20261226.173810",
       "file": "Texura-linux-x64.tar.gz",
-      "path": "updates/packages/0.1.0+20261226.013437/linux-x64/Texura-linux-x64.tar.gz",
-      "sha256": "8c86efa14d564c8d45c41f30073a9870f7296850a20b83814562beb8c772d8c1",
-      "size": 175413498,
-      "publishedAt": "2026-12-26T03:41:21.424Z",
+      "path": "updates/packages/0.1.0+20261226.173810/linux-x64/Texura-linux-x64.tar.gz",
+      "sha256": "e9863b943d2b032a867ca3549a18eef7e5f097872660951241d6a9e51aeaa022",
+      "size": 175799648,
+      "publishedAt": "2026-12-26T17:50:27.688Z",
       "notes": ""
     },
     "win-x64": {
-      "version": "0.1.0+20261226.013437",
+      "version": "0.1.0+20261226.173810",
       "file": "Texura-win-x64.exe",
-      "path": "updates/packages/0.1.0+20261226.013437/win-x64/Texura-win-x64.exe",
-      "sha256": "f9061d97117dc60bd41ecddd7b92e1d6f8bd07aa6b4c908185e63b62fa3d718c",
-      "size": 19139584,
-      "publishedAt": "2026-12-26T01:39:06.897Z",
+      "path": "updates/packages/0.1.0+20261226.173810/win-x64/Texura-win-x64.exe",
+      "sha256": "85ff602634d23eb7fc42092c6149dc4af62461d9d4c66c9d66c1996a91958fdb",
+      "size": 26402816,
+      "publishedAt": "2026-12-26T17:43:28.783Z",
       "notes": ""
     },
     "linux-arm64": {
-      "version": "0.1.0+20261226.013437",
+      "version": "0.1.0+20261226.173810",
       "file": "Texura-linux-arm64.tar.gz",
-      "path": "updates/packages/0.1.0+20261226.013437/linux-arm64/Texura-linux-arm64.tar.gz",
-      "sha256": "7fab362ab76cf4bfe1ebc90d5e350edfa5ffc8076554c353a9941abf0d795f0f",
-      "size": 177107135,
-      "publishedAt": "2026-12-26T03:46:21.533Z",
+      "path": "updates/packages/0.1.0+20261226.173810/linux-arm64/Texura-linux-arm64.tar.gz",
+      "sha256": "3b86a86ba1c88bc52c60fda15c87e05c3ba46983215861acb504309750f5935e",
+      "size": 177483825,
+      "publishedAt": "2026-12-26T17:50:26.937Z",
       "notes": ""
     }
   }
