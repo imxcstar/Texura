@@ -29,12 +29,12 @@
       "notes": "修复 Linux 登录自动启动，兼容 KDE/GNOME 和独立 Hyprland/Sway，并避免重复启动"
     },
     "win-x64": {
-      "version": "0.1.0+20261112.070100",
+      "version": "0.1.0+20261226.013437",
       "file": "Texura-win-x64.exe",
-      "path": "updates/packages/0.1.0+20261112.070100/win-x64/Texura-win-x64.exe",
-      "sha256": "7084d39255bd4b929857f64ee1f4d487f53ad2933307c7b7bcfec2ad55814192",
-      "size": 15115776,
-      "publishedAt": "2026-11-12T07:49:30.789Z",
+      "path": "updates/packages/0.1.0+20261226.013437/win-x64/Texura-win-x64.exe",
+      "sha256": "f9061d97117dc60bd41ecddd7b92e1d6f8bd07aa6b4c908185e63b62fa3d718c",
+      "size": 19139584,
+      "publishedAt": "2026-12-26T01:39:06.897Z",
       "notes": ""
     },
     "linux-arm64": {
