@@ -2,31 +2,31 @@
   "schemaVersion": 1,
   "platforms": {
     "osx-arm64": {
-      "version": "0.1.0+20261112.070100",
+      "version": "0.1.0+20261226.013437",
       "file": "Texura-osx-arm64.dmg",
-      "path": "updates/packages/0.1.0+20261112.070100/osx-arm64/Texura-osx-arm64.dmg",
-      "sha256": "9eb057fe63f9ec4485393b1251bdca5765ce24fa7c5fd154e6ebc81ef3a29fd4",
-      "size": 16686450,
-      "publishedAt": "2026-11-12T07:49:32.570Z",
+      "path": "updates/packages/0.1.0+20261226.013437/osx-arm64/Texura-osx-arm64.dmg",
+      "sha256": "74062172f3fdc4266a35d92613eae54c9a33f9c512d6bdb0aff93989560726fd",
+      "size": 20862323,
+      "publishedAt": "2026-12-26T03:43:38.663Z",
       "notes": ""
     },
     "osx-x64": {
-      "version": "0.1.0+20261112.070100",
+      "version": "0.1.0+20261226.013437",
       "file": "Texura-osx-x64.dmg",
-      "path": "updates/packages/0.1.0+20261112.070100/osx-x64/Texura-osx-x64.dmg",
-      "sha256": "9c8bcb6e5cc1b837a15c84772d7e82d89797f9e958501fb74b57965dee03699d",
-      "size": 18020230,
-      "publishedAt": "2026-11-12T07:49:32.454Z",
+      "path": "updates/packages/0.1.0+20261226.013437/osx-x64/Texura-osx-x64.dmg",
+      "sha256": "c00ca73cc4da7d84e4e43a323c9263eab6bef66ed5ef83e2a20c7677a192334d",
+      "size": 22577457,
+      "publishedAt": "2026-12-26T03:47:09.058Z",
       "notes": ""
     },
     "linux-x64": {
-      "version": "0.1.0+20261112.124600",
+      "version": "0.1.0+20261226.013437",
       "file": "Texura-linux-x64.tar.gz",
-      "path": "updates/packages/0.1.0+20261112.124600/linux-x64/Texura-linux-x64.tar.gz",
-      "sha256": "f4e635b3881ba64b67d07c4020efde7b25c1db77686ccf9e1e23a3a729bd9222",
-      "size": 170480624,
-      "publishedAt": "2026-11-12T13:08:05.483Z",
-      "notes": "修复 Linux 登录自动启动，兼容 KDE/GNOME 和独立 Hyprland/Sway，并避免重复启动"
+      "path": "updates/packages/0.1.0+20261226.013437/linux-x64/Texura-linux-x64.tar.gz",
+      "sha256": "8c86efa14d564c8d45c41f30073a9870f7296850a20b83814562beb8c772d8c1",
+      "size": 175413498,
+      "publishedAt": "2026-12-26T03:41:21.424Z",
+      "notes": ""
     },
     "win-x64": {
       "version": "0.1.0+20261226.013437",
@@ -38,13 +38,13 @@
       "notes": ""
     },
     "linux-arm64": {
-      "version": "0.1.0+20261112.124600",
+      "version": "0.1.0+20261226.013437",
       "file": "Texura-linux-arm64.tar.gz",
-      "path": "updates/packages/0.1.0+20261112.124600/linux-arm64/Texura-linux-arm64.tar.gz",
-      "sha256": "d568da0c707e8ddb08ea1383b0ab441e9447d17c096cbdb0aec909816c2a94ae",
-      "size": 172480216,
-      "publishedAt": "2026-11-12T13:29:56.534Z",
-      "notes": "修复 Linux 登录自动启动，兼容 KDE/GNOME 和独立 Hyprland/Sway，并避免重复启动"
+      "path": "updates/packages/0.1.0+20261226.013437/linux-arm64/Texura-linux-arm64.tar.gz",
+      "sha256": "7fab362ab76cf4bfe1ebc90d5e350edfa5ffc8076554c353a9941abf0d795f0f",
+      "size": 177107135,
+      "publishedAt": "2026-12-26T03:46:21.533Z",
+      "notes": ""
     }
   }
 }
