@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-US" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="Texura — Cross-platform local AI workbench with multi-model chat, project collaboration, CLI, web workbench, and mobile remote access."
+    />
+    <meta name="theme-color" content="#0b0e10" />
+    <link rel="icon" type="image/svg+xml" href="/Texura/website/favicon.svg" />
+    <link rel="apple-touch-icon" href="/Texura/website/icon.png" />
+    <title>Texura — Cross-Platform Local AI Workbench</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("texura-site-theme");
+          var theme = saved === "light" || saved === "dark" ? saved : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+        try {
+          var bcp47Pattern = /^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/i;
+          var rtlBases = { ar: 1, ckb: 1, dv: 1, fa: 1, he: 1, ps: 1, sd: 1, ug: 1, ur: 1, yi: 1 };
+          var canonicalize = function (tag) {
+            var parts = String(tag).trim().replace(/_/g, "-").split("-");
+            var out = [];
+            for (var i = 0; i < parts.length; i++) {
+              var p = parts[i];
+              if (!p) continue;
+              if (out.length === 0) out.push(p.toLowerCase());
+              else if (p.length === 4) out.push(p.charAt(0).toUpperCase() + p.slice(1).toLowerCase());
+              else if (p.length === 2) out.push(p.toUpperCase());
+              else out.push(p.toLowerCase());
+            }
+            return out.join("-");
+          };
+          var parsePref = function (v) {
+            if (!v) return null;
+            var s = String(v).trim().replace(/_/g, "-");
+            if (!s) return null;
+            if (s.toLowerCase() === "auto") return "auto";
+            if (bcp47Pattern.test(s)) return canonicalize(s);
+            return null;
+          };
+          var params = new URLSearchParams(window.location.search);
+          var pref =
+            parsePref(params.get("lang")) ||
+            parsePref(localStorage.getItem("texura.website.language")) ||
+            "auto";
+          var resolved = pref;
+          if (pref === "auto") {
+            var langs = Array.isArray(navigator.languages) ? navigator.languages.slice() : [];
+            if (navigator.language) langs.push(navigator.language);
+            resolved = "en-US";
+            for (var i = 0; i < langs.length; i++) {
+              var candidate = parsePref(langs[i]);
+              if (candidate && candidate !== "auto") {
+                resolved = candidate;
+                break;
+              }
+            }
+          }
+          var base = resolved.split("-")[0].toLowerCase();
+          document.documentElement.lang = resolved;
+          document.documentElement.dir = rtlBases[base] ? "rtl" : "ltr";
+        } catch (e) {
+          document.documentElement.lang = "en-US";
+          document.documentElement.dir = "ltr";
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/Texura/website/assets/index-YXhoW81U.js"></script>
+    <link rel="stylesheet" crossorigin href="/Texura/website/assets/index-DjC-4cdb.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
