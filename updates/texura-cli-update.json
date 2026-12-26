@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "platforms": {
+    "win-x64": {
+      "standard": {
+        "version": "0.1.5+20261226.041600",
+        "file": "texura-cli-win-x64-standard.tar.gz",
+        "path": "updates/cli/0.1.5+20261226.041600/texura-cli-win-x64-standard.tar.gz",
+        "size": 16839858,
+        "sha256": "b1aed84d3d10e63347af37ee45887c1fb0b739e3d0302886b4eda0ed3d6ae2d2",
+        "executableSha256": "8af1a790adbbb8eb2d43a96173c23e7ba095c81b34387445cbc15b03f84467da",
+        "publishedAt": "2026-12-26T04:45:48.507Z"
+      },
+      "computer-use": {
+        "version": "0.1.5+20261226.041600",
+        "file": "texura-cli-win-x64-computer-use.tar.gz",
+        "path": "updates/cli/0.1.5+20261226.041600/texura-cli-win-x64-computer-use.tar.gz",
+        "size": 103312568,
+        "sha256": "6279af4039bf7d4197f866ce5b73bbfee951fb548a1a20db01ff811c777de455",
+        "executableSha256": "9a613e585e8e444e78c9c329ef81b280eb031e356681d86fa078bf5ceaa7e91a",
+        "publishedAt": "2026-12-26T04:45:48.575Z"
+      }
+    },
+    "linux-x64": {
+      "standard": {
+        "version": "0.1.5+20261226.041600",
+        "file": "texura-cli-linux-x64-standard.tar.gz",
+        "path": "updates/cli/0.1.5+20261226.041600/texura-cli-linux-x64-standard.tar.gz",
+        "size": 20155628,
+        "sha256": "f5ab78d82ff580503f584d0ec28539e9663a28f1a3bf6769046dfb08956aeb69",
+        "executableSha256": "c44a3f4138c39f4993ebdcff87857bf267a710f6e5cf5374189b9987a1d70fa7",
+        "publishedAt": "2026-12-26T04:45:48.636Z"
+      }
+    },
+    "linux-arm64": {
+      "standard": {
+        "version": "0.1.5+20261226.041600",
+        "file": "texura-cli-linux-arm64-standard.tar.gz",
+        "path": "updates/cli/0.1.5+20261226.041600/texura-cli-linux-arm64-standard.tar.gz",
+        "size": 19111453,
+        "sha256": "6236e5f0ac4fae94dd533f28b246929688f362b64d2bdbd210029c6be2e1c2bf",
+        "executableSha256": "a65cf421c0efdac608de47be7dccc83667a2a95279c55a8cf0c42cc8d56b6304",
+        "publishedAt": "2026-12-26T04:45:48.686Z"
+      }
+    },
+    "osx-x64": {
+      "standard": {
+        "version": "0.1.5+20261226.041600",
+        "file": "texura-cli-osx-x64-standard.tar.gz",
+        "path": "updates/cli/0.1.5+20261226.041600/texura-cli-osx-x64-standard.tar.gz",
+        "size": 20627792,
+        "sha256": "0710d858c6d86d1940f3bbfad62c484a40f98f90da80a1cf371a36e107f07fb7",
+        "executableSha256": "46667041e7fab2c2b5488c1994b8101c8795bfc9b1c60bb7beaea11e56b17574",
+        "publishedAt": "2026-12-26T04:45:48.738Z"
+      }
+    },
+    "osx-arm64": {
+      "standard": {
+        "version": "0.1.5+20261226.041600",
+        "file": "texura-cli-osx-arm64-standard.tar.gz",
+        "path": "updates/cli/0.1.5+20261226.041600/texura-cli-osx-arm64-standard.tar.gz",
+        "size": 18870307,
+        "sha256": "c3edce05837b7b8aa9297ee9a0db262efdd5c6a7378d9b0d6f08e95ab71969d6",
+        "executableSha256": "72ac969695fdbace20951551c09c5c78b382ee54b0824421b5e3c4607927b269",
+        "publishedAt": "2026-12-26T04:45:48.785Z"
+      }
+    }
+  }
+}
